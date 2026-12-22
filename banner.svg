@@ -79,7 +79,7 @@
 
   <!-- left-aligned text block -->
   <text x="60" y="80" text-anchor="start" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" font-weight="600" fill="#ffffff">jambalong</text>
-  <text x="60" y="108" text-anchor="start" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#ffffff">Shipping apps between dailies.</text>
+  <text x="60" y="108" text-anchor="start" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#ffffff">shipping apps between dailies</text>
 
   <!-- connecting thread beneath the tags, tying the disciplines together -->
   <line x1="60" y1="159" x2="270" y2="159" stroke="url(#line)" stroke-width="1.5">

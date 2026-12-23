@@ -1,4 +1,4 @@
-[![banner](https://raw.githubusercontent.com/jambalong/jambalong/refs/heads/main/banner.svg?v=4)](https://ambalong.dev)
+[![banner](https://raw.githubusercontent.com/jambalong/jambalong/refs/heads/main/banner.svg?v=5)](https://ambalong.dev)
 
 i build stuff i'd use myself.
 
